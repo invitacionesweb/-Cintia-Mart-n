@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINTIA &amp; MARTÍN</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.6.0/font/bootstrap-icons.css" integrity="sha384-7ynz3n3tAGNUYFZD3cWe5PDcE36xj85vyFkawcF6tIwxvIecqKvfwLiaFdizhPpN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelementplayer.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+</head>
+<body>
+
+  
+    <div class="background"></div>
+
+    <!-- Frase de portada: "No es un simulacro: ¡nos casamos!"
+         Va en la imagen de portada. Si la preferís como texto, descomentá esta línea:
+    <p data-aos="fade-up" class="titulocontador">No es un simulacro: ¡nos casamos!</p>
+    -->
+
+    <div class="audiodiv">
+        <audio id="myAudio" preload="auto">
+            <source src="./frank.mp3" type="audio/mpeg">
+        </audio>
+        <div id="playPauseBtn" class="play">
+            <img src="./img/notamusical.png" alt="Icono de música">
+        </div>
+    </div>
+
+
+    <p data-aos="fade-up" class="titulocontador">Faltan:</p>
+    <div class="contador">
+        <div class="bloque">
+            <div data-aos="fade-up" id="dias" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">Días</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="horas" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">horas</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="minutos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">minutos</div>
+        </div>
+        <div class="bloque">
+            <div data-aos="fade-up" id="segundos" class="numero"></div>
+            <div data-aos="fade-up" class="etiqueta">segundos</div>
+        </div>
+    </div>
+
+    <div class="datos-ubicacion">
+        <div>
+            <img data-aos="fade-down" src="./img-editable/icono1.png" alt="">
+        </div>
+        <div class="datos">
+            <div>
+                <p data-aos="fade-up">19:00 Hs - La Catalá (Ruta Provincial A174, km 56)</p>
+  
+                <a data-aos="fade-up" class="boton" target="_blank" href="https://maps.app.goo.gl/EVaC6DY1KZ8wUa2aA">CÓMO LLEGAR</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="novios">
+      
+        <img src="./img-editable/fotos2.png" alt="">
+        <div class="icono2">
+            <img data-aos="fade-down" src="./img-editable/icono2.png" alt="">
+        </div>
+        <div class="icono3">
+            <img data-aos="fade-up" src="./img-editable/icono3.png" alt="">
+        </div>
+    </div>
+
+    <div class="timeline">
+        <p class="timeline-title">El gran día...</p>
+        <div class="iconos">
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/tulugar.png" alt="icono">
+                <p data-aos="fade-up">18:45 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Toma tu lugar</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/anillos.png" alt="icono">
+                <p data-aos="fade-up">19:30 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Ceremonia civil</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/copas.png" alt="icono">
+                <P data-aos="fade-up" class="timing-text">Recepción</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/cena.png" alt="icono">
+                <P data-aos="fade-up" class="timing-text">Cena</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/fiesta.png" alt="icono">
+                <P data-aos="fade-up" class="timing-text">Fiesta</P>
+            </div>
+            <div class="iconos-block">
+                <img data-aos="fade-up" src="./img-editable/vueltaacasa.png" alt="icono">
+                <p data-aos="fade-up">03:00 Hs</p>
+                <P data-aos="fade-up" class="timing-text">Vuelta a casa</P>
+            </div>
+        </div>
+    </div>
+
+    <div id="section2" class="accordion">
+        <h3 data-aos="fade-up">Antes de que nos consultes...</h3>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿CÓMO ME VISTO?</button>
+            <div class="accordion-content">
+                <p>QUEREMOS QUE DISFRUTEN AL MÁXIMO Y SE SIENTAN ESPECTACULARES, PERO NO OLVIDEN QUE ES UNA OCASIÓN MUY ESPECIAL. 📸 LAS FOTOS QUEDAN PARA SIEMPRE, ASÍ QUE LA CONSIGNA ES ELEGANTE Y CON TODA LA ONDA. RECUERDEN QUE EL BLANCO ESTÁ RESERVADO EXCLUSIVAMENTE PARA LA NOVIA. 🤍</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿QUÉ LES REGALO?</button>
+            <div class="accordion-content">
+                <p>EL MEJOR REGALO ES QUE ESTÉS CON NOSOTROS, 🤍 PERO SI QUERÉS SUMAR UN MIMO A ESTA NUEVA ETAPA TE DEJAMOS NUESTROS DATOS</p>
+                <div class="gift-block">
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="0070355830004007609032">COPIAR CBU</div>
+                    </div>
+                    <br>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="ambaschcintia18">COPIAR ALIAS</div>
+                    </div>
+                    <br>
+                    <p>BANCO GALICIA</p>
+                    <p>TITULAR DE LA CUENTA: AMBASCH CINTIA ESTEFANÍA</p>
+                </div>
+            </div>
+        </div>
+
+  
+   
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">VALOR DE LA TARJETA</button>
+            <div class="accordion-content">
+                <p>TARJETA ADULTO: $183.600</p>
+                <p>TARJETA NIÑO (DE 3 A 10 AÑOS): $91.800</p>
+                <p>IMPORTANTE: EL COSTO DE LA TARJETA SE ACTUALIZARÁ MENSUALMENTE POR IPC A PARTIR DEL 15 DE CADA MES. PODRÁN HACER ENTREGAS PARCIALES HASTA CANCELAR LA TOTALIDAD.</p>
+                <div class="gift-block">
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="0070355830004007609032">COPIAR CBU</div>
+                    </div>
+                    <br>
+                    <div class="gift-box">
+                        <div class="boton2" data-copy="ambaschcintia18">COPIAR ALIAS</div>
+                    </div>
+                    <br>
+                    <p>BANCO GALICIA</p>
+                    <p>TITULAR DE LA CUENTA: AMBASCH CINTIA ESTEFANÍA</p>
+                </div>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿DÓNDE ESTACIONO?</button>
+            <div class="accordion-content">
+                <p>¡SABEMOS QUE NO QUERÉS ANDAR DANDO VUELTAS! EN EL SALÓN HAY ESPACIO PARA ESTACIONAR CON COMODIDAD Y SEGURIDAD. 🚗</p>
+            </div>
+        </div>
+
+        <div data-aos="fade-up" class="accordion-item">
+            <button class="accordion-header">¿PODEMOS LLEVAR A LOS PEQUES?</button>
+            <div class="accordion-content">
+                <p>SÍ, CLARO QUE PUEDEN, PERO TENGAN EN CUENTA QUE ES UNA CELEBRACIÓN PENSADA PARA ADULTOS Y NO HABRÁ SERVICIO DE ANIMACIÓN Y/O CUIDADO PARA NIÑOS.</p>
+            </div>
+        </div>
+
+     
+
+
+
+        <div class="icono4">
+            <img data-aos="fade-down" src="./img-editable/icono4.png" alt="">
+        </div>
+        <div class="icono5">
+            <img data-aos="fade-up" src="./img-editable/icono5.png" alt="">
+        </div>
+    </div>
+
+    <div class="forms">
+       <!-- ¡OJO! Reemplazar el "action" por la URL del Apps Script de Cintia & Martín.
+            Revisar también si form.js tiene una URL de script adentro. -->
+       <form name="asistenciaform" method="POST" action="https://script.google.com/macros/s/AKfycbwpUAZDMkf1EhlAqLhcTPmcgUUpLAwPfdBio9sPaAt0XlSSxndHJSoFL0DMP5Efbg9E/exec" class="formulario">
+
+            <label data-aos="fade-up" class="formtitle">Sólo faltás vos, ¿venís?</label>
+
+            <div class="radio-group">
+                <label class="radio-option">
+                <input type="radio" name="ASISTENCIA" value="sí" required />
+                <span>Sí</span>
+                </label>
+                <label class="radio-option">
+                <input type="radio" name="ASISTENCIA" value="no" />
+                <span>No</span>
+                </label>
+    
+            </div>
+
+            <input type="text" name="NOMBRE" placeholder="Nombre" required />
+            <input type="text" name="APELLIDO" placeholder="Apellido" required />
+             <select name="COMENSAL">
+                <option value="" disabled selected>Tipo de comensal</option>
+                <option value="1 PAGO">Niño (3 a 10 años)</option>
+                <option value="3 PAGOS">joven - adulto</option>
+               
+            </select>
+                         <select name="TARJETA">
+                <option value="" disabled selected>¿Cómo abonarás la tarjeta?</option>
+                <option value="1 PAGO">En 1 pago</option>
+                <option value="3 PAGOS">En tres pagos</option>
+               
+            </select>
+            <select name="DIETA">
+                <option value="" disabled selected>¿Alguna dieta especial?</option>
+                <option value="Nada">Nada / Como de todo</option>
+                <option value="Vegetariano">Vegetariano</option>
+                <option value="Vegano">Vegano</option>
+                <option value="Celíaco">Celíaco</option>
+                <option value="Baja en sodio">Baja en sodio</option>
+                <option value="Keto">Keto</option>
+                <option value="Sin lactosa">Sin lactosa</option>
+                <option value="Alergias" id="opcionAlergia">Alergias (¿cuál?)</option>
+            </select>
+
+            <!-- Sin "name" a propósito: lo que escriben viaja dentro de DIETA
+                 ("Alergias: maní"), así no hace falta otra columna en la planilla. -->
+            <input type="text" id="alergiaDetalle" placeholder="¿A qué sos alérgico/a?" style="display:none" />
+        
+            <textarea name="CANCION" placeholder="Recomendale una canción al DJ 🎶"></textarea> 
+            <textarea name="MENSAJE" placeholder="Dejale un mensaje a los novios 🤍"></textarea> 
+
+            <button type="submit" class="boton">ENVIAR</button>
+        </form>
+
+
+
+        <p data-aos="fade-up">RECORDÁ COMPLETAR EL <br> FORMULARIO ANTES DEL 31 DE AGOSTO.</p>
+    </div>
+
+    <div class="novios">
+      
+        <img src="./img-editable/fotos1.png" alt="">
+        <div class="icono6">
+            <img data-aos="fade-up" src="./img-editable/icono6.png" alt="">
+        </div>
+    </div>
+
+    <div class="end">
+        <img data-aos="fade-up" src="./img-editable/manosanillos.png" alt="">
+        <h2 data-aos="fade-up">Cintia &amp; Martín</h2>
+        <p data-aos="fade-down">Te esperamos</p>
+    </div>
+
+    <footer>
+        <div class="contenido">
+            <div>
+                <img src="./img/logosiquiero.png" alt="icono si quiero">
+                <p>Hecho con &hearts; <br>
+                &#169; <b>Si,quiero!</b> - invitaciones inteligentes.
+                <br> Todos los derechos reservados.</p>
+            </div>
+            <div class="contenido-list">
+                <ul>
+                    <li><a target="_blank" href="https://www.instagram.com/siquiero.arg/"><i class="bi bi-instagram"></i></a></li>
+                    <li><a target="_blank" href="https://www.facebook.com/Invitaciones-web-112187784608681"><i class="bi bi-facebook"></i></a></li>
+                    <li><a target="_blank" href="mailto:siquiero.invitaciones@gmail.com"><i class="bi bi-envelope"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Contador: reemplaza a countdwon.js, que tenía la fecha de la otra pareja -->
+    <script>
+        (function () {
+            var fecha = new Date('2027-10-02T19:00:00-03:00').getTime();
+            function poner(id, n) {
+                document.getElementById(id).textContent = String(n).padStart(2, '0');
+            }
+            function actualizar() {
+                var s = Math.max(0, Math.floor((fecha - Date.now()) / 1000));
+                poner('dias', Math.floor(s / 86400));
+                poner('horas', Math.floor(s / 3600) % 24);
+                poner('minutos', Math.floor(s / 60) % 60);
+                poner('segundos', s % 60);
+            }
+            actualizar();
+            setInterval(actualizar, 1000);
+        })();
+    </script>
+    <script src="./reproductor.js"></script>
+    <script src="./form.js"></script>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mediaelement/4.2.16/mediaelement-and-player.min.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            AOS.init();
+
+            // Reproduce el audio apenas la persona hace el primer scroll
+            var audio = document.getElementById('myAudio');
+            function playOnScroll() {
+                audio.play().catch(function (e) {
+                    console.warn('El navegador bloqueó la reproducción automática', e);
+                });
+                document.removeEventListener('scroll', playOnScroll);
+            }
+            document.addEventListener('scroll', playOnScroll);
+
+            // Acordeón de preguntas frecuentes (uno abierto a la vez)
+            var headers = document.querySelectorAll('.accordion-header');
+            headers.forEach(function (header) {
+                header.addEventListener('click', function () {
+                    var item = header.parentElement;
+                    var yaEstabaActivo = item.classList.contains('active');
+                    headers.forEach(function (otroHeader) {
+                        otroHeader.parentElement.classList.remove('active');
+                    });
+                    if (!yaEstabaActivo) item.classList.add('active');
+                });
+            });
+
+            // Alergias: muestra el campo de detalle y lo suma al valor de DIETA
+            var dieta = document.querySelector('select[name="DIETA"]');
+            var opcion = document.getElementById('opcionAlergia');
+            var detalle = document.getElementById('alergiaDetalle');
+            function actualizarAlergia() {
+                var activa = opcion.selected;
+                detalle.style.display = activa ? '' : 'none';
+                detalle.required = activa;
+                opcion.value = detalle.value.trim() ? 'Alergias: ' + detalle.value.trim() : 'Alergias';
+            }
+            dieta.addEventListener('change', actualizarAlergia);
+            detalle.addEventListener('input', actualizarAlergia);
+            dieta.form.addEventListener('reset', function () { setTimeout(actualizarAlergia, 0); });
+
+            // Copiar CBU / alias al portapapeles
+            document.querySelectorAll('[data-copy]').forEach(function (el) {
+                el.addEventListener('click', function () {
+                    copiarAlPortapapeles(el.getAttribute('data-copy'));
+                });
+            });
+        });
+
+        function copiarAlPortapapeles(texto) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(texto)
+                    .then(function () { alert('Copiaste "' + texto + '" a tu portapapeles'); })
+                    .catch(function () { copiarAlPortapapeleFallback(texto); });
+            } else {
+                copiarAlPortapapeleFallback(texto);
+            }
+        }
+
+        function copiarAlPortapapeleFallback(texto) {
+            var tempInput = document.createElement('input');
+            document.body.appendChild(tempInput);
+            tempInput.value = texto;
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            alert('Copiaste "' + texto + '" a tu portapapeles');
+        }
+    </script>
+
+</body>
+</html>
